@@ -1,10 +1,24 @@
 # NiOni
 
-NiOni is a self-contained, offline multi-agent environment built for uninterrupted creation.
-It unites persistent memory, voice interaction, video and image viewing, document editing, and a dedicated persona editor in one cohesive workspace.
+### Private. Powerful. Effortless.
 
-Advanced AI audio controls and integrated chat archiving keep every session flowing without interruption. A GPU-backed core ensures smooth, reliable performance for extended chats and creative sessions. NIONI’s custom model store allows effortless model downloads without searching, and a default model comes built in — ready to converse the moment you launch.
+NiOni was designed as a self-contained, offline multi-agent environment for uninterrupted creation, bringing AI interaction and creative tools into a cohesive workspace.
 
-Custom premium themes and interface options bring a refined, personal feel to every workspace, blending precision, privacy, and performance in a single system built entirely for you.
+## Original Product Design
 
-Private. Powerful. Effortless.    Created By ArcticBeast Software 10/4/2025
+- Persistent memory and integrated chat archiving.
+- Voice interaction and advanced AI audio controls.
+- Video and image viewing, document editing, and a dedicated persona editor.
+- GPU-backed operation for extended chat and creative sessions.
+- An integrated model store and a built-in default model.
+- Custom premium themes and interface options.
+
+## Project Status
+
+The original NiOni project has been discontinued in favor of a newer AI software project, [NIONI™ Pro](https://github.com/dclore78/Nioni-Pro), an independent, locally operated AI agent workstation.
+
+This repository preserves the original product concept and development history.
+
+## Original Attribution
+
+Created by ArcticBeast Software on October 4, 2025, as recorded in the original project README.
